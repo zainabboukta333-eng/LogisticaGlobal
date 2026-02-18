@@ -1,17 +1,75 @@
 package org.example;
 
+import java.io.File;
+import org.w3c.dom.xpath.XPathNamespace;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    static void main() {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        IO.println(String.format("Hello and welcome!"));
+    private static final String ARCHIVO_ENTRADA = "datos/envios_entrada.csv";
+    private static final String ARCHIVO_VALIDOS = "datos/envios_validos.csv";
+    private static final String ARCHIVO_ERRORES = "datos/errores.log";
+    private static final String ARCHIVO_RESUMEN = "datos/resumen_kilos.txt";
+    private static final String CARPETA_PROCESADOS = "datos/procesados";
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            IO.println("i = " + i);
+    /// Caracter separador del CSV. En este proyecto usaremos ";" en vez de ","
+    private static final String SEPARADOR = ";";
+
+    static void main(String[] args) {
+        System.out.println("===============================");
+        System.out.println("Sistema de Procesamiento - Logistica Global S.A.");
+        System.out.println("===============================");
+
+        procesarArchivo();
+    }
+        /// METODO PRINCIPAL DE PROCESAMIENTO
+        private static void procesarArchivo() {
+            /// 1. Verificamos que existe la estructura de carpetas
+            /// La clase File nos permite trabajar con rutas del sistema de archivos
+            /// sin aún abrir ningún archivo.
+
+            verificarEstructuraCarpetas();
+            File archivoEntrada = new File(ARCHIVO_ENTRADA);
+
+            if (!archivoEntrada.exists())
+                System.out.println("ERROR: Archivo no encontrado -> " + ARCHIVO_ENTRADA);
+                System.out.println("Por favor, coloque el archivo en la carpeta 'datos/'"); -> " + ARCHIVO_ENTRADA);
+
         }
+
+        private static void verificarEstructuraCarpetas() {
+            ///  IMPORTANTE: File solo representa la ruta, no abre ni crea nada todavía
+
+
+        System.out.println("Archivo de entrada encontrada:" + ARCHIVO_ENTRADA);
+        System.out.println("Iniciando procesamiento...\n:");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        /// I/O: input, output
+
+
+
+
+
+
+
     }
 }
